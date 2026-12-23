@@ -4,9 +4,23 @@ Data for AI agents that is slow to assemble alone, over a remote MCP server or p
 
 **MCP server (streamable HTTP, no account needed):** `https://endpoint-factory.up.railway.app/mcp`
 
+## Add it to your agent
+
+| Client | How |
+| --- | --- |
+| Claude Code | `claude mcp add --transport http endpoint-factory https://endpoint-factory.up.railway.app/mcp` |
+| Claude Code, with the lookup skill | `claude plugin marketplace add radargghq-ui/mcp-publish`, then `claude plugin install endpoint-factory@endpoint-factory-tools` |
+| Gemini CLI | `gemini extensions install https://github.com/radargghq-ui/mcp-publish` |
+| Cursor | [Add to Cursor](https://cursor.com/en/install-mcp?name=endpoint-factory&config=eyJ1cmwiOiAiaHR0cHM6Ly9lbmRwb2ludC1mYWN0b3J5LnVwLnJhaWx3YXkuYXBwL21jcCJ9) |
+| VS Code | [Add to VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=endpoint-factory&config=%7B%22type%22%3A%20%22http%22%2C%20%22url%22%3A%20%22https%3A//endpoint-factory.up.railway.app/mcp%22%7D) |
+| Anything else | the config below |
+
 ```json
 { "mcpServers": { "endpoint-factory": { "url": "https://endpoint-factory.up.railway.app/mcp" } } }
 ```
+
+## Tools
+
 
 | Tool | What comes back |
 | --- | --- |

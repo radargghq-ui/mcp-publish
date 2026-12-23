@@ -1,0 +1,12 @@
+{
+  "name": "endpoint-factory-tools",
+  "description": "Data tools for agents from Endpoint Factory",
+  "owner": { "name": "Endpoint Factory" },
+  "plugins": [
+    {
+      "name": "endpoint-factory",
+      "source": "./plugins/endpoint-factory",
+      "description": "SEC delisting deadlines, merger outside dates and reverse splits with source sentences, plus a Python upgrade check"
+    }
+  ]
+}

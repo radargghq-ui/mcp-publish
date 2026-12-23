@@ -1,0 +1,12 @@
+{
+  "name": "endpoint-factory",
+  "version": "1.2.1",
+  "description": "SEC 8-K data with source sentences: delisting deadlines, merger outside dates, reverse splits. Plus a Python upgrade check.",
+  "mcpServers": {
+    "endpoint-factory": {
+      "type": "http",
+      "url": "https://endpoint-factory.up.railway.app/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

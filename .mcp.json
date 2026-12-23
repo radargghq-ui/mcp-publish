@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "endpoint-factory": {
+      "type": "http",
+      "url": "https://endpoint-factory.up.railway.app/mcp"
+    }
+  }
+}
