@@ -2,6 +2,9 @@
   "name": "endpoint-factory",
   "version": "1.2.1",
   "description": "SEC delisting deadlines, merger outside dates and reverse splits with source sentences, plus a Python upgrade check",
-  "author": { "name": "Endpoint Factory" },
-  "homepage": "https://github.com/radargghq-ui/mcp-publish"
+  "author": {
+    "name": "Endpoint Factory"
+  },
+  "homepage": "https://github.com/radargghq-ui/mcp-publish",
+  "license": "MIT"
 }

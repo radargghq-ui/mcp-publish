@@ -35,3 +35,5 @@ SEC rows are read hourly from 8-K filings, each with the source sentence and fil
 Free during preview; per-call pricing is planned. HTTP docs: [llms.txt](https://endpoint-factory.up.railway.app/llms.txt), [OpenAPI](https://endpoint-factory.up.railway.app/openapi.json). In the official MCP Registry as `io.github.radargghq-ui/endpoint-factory`.
 
 What we store and why: [privacy](https://endpoint-factory.up.railway.app/v1/privacy). Questions or a wrong row: open an issue here.
+
+The files in this repository are under the MIT license. The hosted service and its data are not part of it.
