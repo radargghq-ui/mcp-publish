@@ -1,0 +1,15 @@
+{
+  "actorSpecification": 1,
+  "name": "sec-event-dates",
+  "title": "SEC Event Dates: Delisting Deadlines, Reverse Splits, Mergers",
+  "description": "Upcoming Nasdaq/NYSE delisting deadlines, reverse stock splits and merger outside dates, read hourly from SEC 8-K filings. Every row has the source sentence and filing link.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "minMemoryMbytes": 128,
+  "maxMemoryMbytes": 256,
+  "dockerfile": "./Dockerfile",
+  "readme": "./README.md",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": { "dataset": "./dataset_schema.json" }
+}

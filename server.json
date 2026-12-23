@@ -3,11 +3,11 @@
   "name": "io.github.radargghq-ui/endpoint-factory",
   "title": "Endpoint Factory",
   "description": "SEC 8-K data: delisting deadlines, merger outside dates, reverse splits; Python upgrade check.",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://web-production-5b4f3753.up.railway.app/mcp"
+      "url": "https://endpoint-factory.up.railway.app/mcp"
     }
   ]
 }

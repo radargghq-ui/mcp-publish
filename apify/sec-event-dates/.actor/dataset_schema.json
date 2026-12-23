@@ -1,0 +1,36 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "event_type": { "type": "string", "description": "listing_deadlines, reverse_splits or merger_outside_dates" },
+      "event_date": { "type": ["string", "null"], "description": "The deadline, split date or outside date (YYYY-MM-DD)" },
+      "ticker": { "type": ["string", "null"] },
+      "company": { "type": ["string", "null"] },
+      "status": { "type": ["string", "null"], "description": "upcoming, passed, superseded or regained_reported" },
+      "source_sentence": { "type": ["string", "null"], "description": "The sentence in the filing that states the date" },
+      "filing_url": { "type": ["string", "null"] },
+      "filed": { "type": ["string", "null"], "description": "Filing date" },
+      "data_as_of": { "type": ["string", "null"], "description": "When we last read SEC filings" }
+    },
+    "additionalProperties": true
+  },
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": { "fields": ["event_date", "ticker", "company", "event_type", "status", "source_sentence", "filing_url"] },
+      "display": {
+        "component": "table",
+        "properties": {
+          "event_date": { "label": "Date", "format": "text" },
+          "ticker": { "label": "Ticker", "format": "text" },
+          "company": { "label": "Company", "format": "text" },
+          "event_type": { "label": "Event", "format": "text" },
+          "status": { "label": "Status", "format": "text" },
+          "source_sentence": { "label": "Source sentence", "format": "text" },
+          "filing_url": { "label": "Filing", "format": "link" }
+        }
+      }
+    }
+  }
+}

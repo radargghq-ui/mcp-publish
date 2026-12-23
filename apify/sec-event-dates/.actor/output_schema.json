@@ -1,0 +1,7 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "SEC event dates",
+  "properties": {
+    "rows": { "type": "string", "title": "Event rows", "template": "{{links.apiDefaultDatasetUrl}}/items" }
+  }
+}
