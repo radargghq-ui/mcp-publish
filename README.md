@@ -19,3 +19,5 @@ Data for AI agents that is slow to assemble alone, over a remote MCP server or p
 SEC rows are read hourly from 8-K filings, each with the source sentence and filing link. They are read automatically and can be wrong, so check the sentence before acting. Not investment advice.
 
 Free during preview; per-call pricing is planned. HTTP docs: [llms.txt](https://endpoint-factory.up.railway.app/llms.txt), [OpenAPI](https://endpoint-factory.up.railway.app/openapi.json). In the official MCP Registry as `io.github.radargghq-ui/endpoint-factory`.
+
+What we store and why: [privacy](https://endpoint-factory.up.railway.app/v1/privacy). Questions or a wrong row: open an issue here.
